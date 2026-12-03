@@ -1,4 +1,4 @@
-FROM quay.io/openshift/origin-cli:5.1 AS openshift_cli
+FROM quay.io/openshift/origin-cli:5.2 AS openshift_cli
 
 FROM public.ecr.aws/aws-cli/aws-cli:2.43.1
 
