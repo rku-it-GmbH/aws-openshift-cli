@@ -1,6 +1,6 @@
 FROM quay.io/openshift/origin-cli:5.2 AS openshift_cli
 
-FROM public.ecr.aws/aws-cli/aws-cli:2.44.8
+FROM public.ecr.aws/aws-cli/aws-cli:2.44.9
 
 COPY --from=openshift_cli /usr/bin/oc /usr/local/bin/oc
 COPY --from=openshift_cli /usr/bin/kubectl /usr/local/bin/kubectl
